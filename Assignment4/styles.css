@@ -1,0 +1,166 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Georgia, serif;
+}
+
+
+
+.heading{
+    text-align:center;
+    background:linear-gradient(to right,red,orange,yellowgreen,yellow);
+    text-decoration:underline;
+    padding:10px;
+    margin:15px 10px;
+}
+
+
+
+.nav{
+    width:55%;
+    margin:auto;
+    background:turquoise;
+    border:2px solid red;
+    border-radius:20px;
+    padding:20px;
+}
+
+.nav ul{
+    width:150px;
+    margin:auto;
+}
+
+.nav li{
+    font-size:22px;
+    font-weight:bold;
+}
+.offer-container{
+    margin:30px 10px;
+    background:#8ef2d0;
+    border:2px solid black;
+    border-radius:20px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-evenly;
+    padding:15px;
+}
+
+.offer-box{
+    width:28%;
+    min-width:280px;
+    background:#11dfe5;
+    border:2px solid green;
+    border-radius:20px;
+    text-align:center;
+    padding:20px;
+    margin:10px;
+    font-weight:bold;
+}
+.center{
+    width:35%;
+}
+.performer-container{
+    margin:30px 10px;
+    padding:40px;
+    display:flex;
+    justify-content:space-evenly;
+    flex-wrap:wrap;
+    background:radial-gradient(circle,blue,cyan,green);
+}
+
+.card{
+    width:220px;
+    height:160px;
+    background:yellow;
+    border:2px solid red;
+    border-radius:15px;
+    text-align:center;
+    padding-top:15px;
+    margin:15px;
+}
+
+.card h3{
+    color:brown;
+    text-decoration:underline;
+    margin:15px 0;
+}
+/* Career Section */
+
+.career{
+    width:95%;
+    margin:30px auto;
+    border:2px solid black;
+}
+
+/* Heading */
+
+.career-heading{
+    background:red;
+    color:white;
+    text-align:center;
+    padding:8px;
+    font-size:40px;
+}
+
+/* Grid Container */
+
+.career-container{
+    display:grid;
+    grid-template-columns:2fr 2fr 2fr 1fr;
+    gap:8px;
+    padding: 10px;
+}
+
+/* Common Box */
+
+.box{
+    color:white;
+    font-size:22px;
+    font-weight:bold;
+    text-align:center;
+    padding:10px;
+}
+
+
+
+.box1{
+    background:lightgreen;
+    grid-row: 1 / span 1;
+}
+
+.box2{
+    background:lightblue;
+    grid-row: 1 / span 1;
+}
+
+.box3{
+    background:blue;
+    grid-row: 1 / span 1;
+}
+
+.box4{
+    background:black;
+    color:white;
+    grid-row:1 / span 2;
+    padding:15px;
+}
+.box4 a{
+    color:white;
+    font-size:22px;
+}
+.box5{
+    background:orange;
+    color:white;
+    font-size:22px;
+    font-weight:bold;
+    padding:10px;
+    grid-column:1 / span 3;   
+}
+.footer{
+    background:#18dddd;
+    text-align:center;
+    font-size:40px;
+    font-weight:bold;
+    padding:10px;
+}
